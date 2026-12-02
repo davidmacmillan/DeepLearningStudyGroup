@@ -15,7 +15,11 @@ Zoom and Discord links are on the meetup page:
 https://www.meetup.com/handsonprogrammingevents/          
 ___________________________________________________________________________________________________________
 ### ======== 2026 ========   
-    
+
+### Paper for December 8, 2026:   
+Recursa: Toward Recursively Self-Improving Foundation Model Systems   
+https://arxiv.org/pdf/2611.04035    
+   
 ### Paper for December 1, 2026:    
 Understanding, Predicting, and Steering LLM Behavior via Representational Effective Theory    
 https://arxiv.org/pdf/2605.09294   
