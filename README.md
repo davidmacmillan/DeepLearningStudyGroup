@@ -19,7 +19,7 @@ ________________________________________________________________________________
 ### Paper for December 15, 2026:    
 Intelligence as a Resource    
 https://arxiv.org/abs/2612.04545    
-Additional material including summary of above, plus summaries of 10 top references in the paper:   
+Link to additional material including AI generated summary of above, plus AI gen. summaries of 10 top references in the paper:    
 https://github.com/davidmacmillan/DeepLearningStudyGroup/blob/master/2026-12-15_summaries.zip   
     
 ### Paper for December 8, 2026:   
