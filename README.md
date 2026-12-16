@@ -16,6 +16,10 @@ https://www.meetup.com/handsonprogrammingevents/
 ___________________________________________________________________________________________________________
 ### ======== 2026 ========   
     
+### Paper for December 22, 2026:    
+Thoughtful Prediction for Data-Efficient Pretraining    
+https://arxiv.org/abs/2612.05253    
+    
 ### Paper for December 15, 2026:    
 Intelligence as a Resource    
 https://arxiv.org/abs/2612.04545    
