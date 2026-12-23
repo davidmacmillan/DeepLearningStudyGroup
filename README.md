@@ -16,6 +16,10 @@ https://www.meetup.com/handsonprogrammingevents/
 ___________________________________________________________________________________________________________
 ### ======== 2026 ========   
     
+### Paper for December 29, 2026:    
+Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information    
+https://oasys-lab.org/papers/pedagogical-rl.pdf    
+    
 ### Paper for December 22, 2026:    
 Thoughtful Prediction for Data-Efficient Pretraining    
 https://arxiv.org/abs/2612.05253    
