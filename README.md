@@ -340,7 +340,7 @@ https://securemachinery.com/2025/12/18/loss-functions-and-optimizers/
 When Models Manipulate Manifolds: The Geometry of a Counting Task    
 https://transformer-circuits.pub/2025/linebreaks/index.html    
 
-# ======== 2025 ========   
+## ======== 2025 ========   
 
 ### Paper for December 30, 2025:   
 NVIDIA-Nemotron-3-White-Paper.pdf   
@@ -692,7 +692,7 @@ https://arxiv.org/pdf/2404.02905
 There is at least one YouTube:   
 https://www.youtube.com/watch?v=yJ396Ksiv2s   
 
-# ======== 2024 ========  
+## ======== 2024 ========  
 ### No paper or meeting for December 31, 2024 - Happy New Year!   
    
 ### No paper or meeting for December 24, 2024 - Happy Holidays!   
@@ -1096,7 +1096,7 @@ The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networ
 https://arxiv.org/pdf/2306.17844.pdf  
 
 ___________________________________________________________________________________________________________
-# ======== 2023 ========
+## ======== 2023 ========
 
 ### Tuesday, November 21, 2023  
 paper:  MemGPT -Towards LLMs as an Operating System https://arxiv.org/pdf/2310.08560.pdf     
@@ -1354,7 +1354,7 @@ Paper:  https://arxiv.org/pdf/1707.06690.pdf - DeepPath: A Reinforcement Learnin
 Paper: https://arxiv.org/abs/2212.04458 - GENERAL-PURPOSE IN-CONTEXT LEARNING BY META-LEARNING TRANSFORMERS  
 
 ___________________________________________________________________________________________________________
-# ======== 2022 ========
+## ======== 2022 ========
 
 ### Wednesday, Dec 21, 2022  
 paper:  https://arxiv.org/pdf/2209.04836.pdf - Git Re-Basin: Merging Models modulo Permutation Symmetries  
@@ -1714,7 +1714,7 @@ https://arxiv.org/abs/1905.10403 - Neural Jump Stochastic Differential Equations
 http://implicit-layers-tutorial.org/neural_odes/ - We're continuing this from last week. This week we'll cover Ch 3,4,5.
 
 ___________________________________________________________________________________________________________
-# ======== 2020 ========
+## ======== 2020 ========
 
 ### Wednesday, December 30, 2020 - 
 http://implicit-layers-tutorial.org/ - NeurIPS tutorial on deep implicit networks
@@ -1799,7 +1799,7 @@ https://arxiv.org/pdf/1912.09524.pdf - Evolving ab initio trading strategies in 
 https://arxiv.org/pdf/1911.05892.pdf - Reinforcement Learning for Market Making in Multi-agent Dealer Market  
 
 ___________________________________________________________________________________________________________
-# ======== 2019 ========
+## ======== 2019 ========
 
 ### Dec 18, 2019 - Hacker Dojo
 https://www.nature.com/articles/s41586-019-1724-z.epdf?author_access_token=lZH3nqPYtWJXfDA10W0CNNRgN0jAjWel9jnR3ZoTv0PSZcPzJFGNAZhOlk4deBCKzKm70KfinloafEF1bCCXL6IIHHgKaDkaTkBcTEv7aT-wqDoG1VeO9-wO3GEoAMF9bAOt7mJ0RWQnRVMbyfgH9A%3D%3D   
@@ -1853,7 +1853,6 @@ https://arxiv.org/pdf/1906.08253.pdf - When to trust your model: model-based pol
 
 ### July 24, 2019 - Hacker Dojo 
 https://arxiv.org/pdf/1901.09321.pdf - Fixup initialization - residual learning without normalization  
-
 
 ### July 17, 2019 - Hacker Dojo
 http://proceedings.mlr.press/v97/mahoney19a/mahoney19a.pdf  - Traditional and heavy tailed self regularization in neural net models 
@@ -1936,7 +1935,7 @@ https://arxiv.org/pdf/1812.07626.pdf - Universal Successor Features Approximator
 https://arxiv.org/pdf/1810.12715.pdf - On the Effectiveness of Interval Bound Propagation for Training Verifiably Robust Models  
 
 ___________________________________________________________________________________________________________
-# ======== 2018 ========
+## ======== 2018 ========
 
 ### December 17, 2018 - Hacker Dojo
 https://openreview.net/pdf?id=S1x4ghC9tQ - Temporal Difference Variational Autoencoder
@@ -1966,10 +1965,8 @@ https://arxiv.org/pdf/1810.12894.pdf - Exploration by Random Network Distillatio
 ### November 5, 2018 - Hacker Dojo 
 https://arxiv.org/pdf/1810.04805.pdf - Pre-trainged bi directional transformers for language translation  
 
-
 ### October 22, 2018 - Hacker Dojo  
 https://arxiv.org/pdf/1801.02613.pdf - Characterizing Adversarial Examples using Local Intrinsic Dimensionality  
-
 
 ### October 15, 2018 - Hacker Dojo  
 https://arxiv.org/pdf/1808.06670.pdf - Learning Deep Representations by Mutual Estimation Estimation and Maximization - Hjelm, Bengio  
@@ -2032,7 +2029,6 @@ https://openreview.net/pdf?id=BJOFETxR- - Learning to represent programs with gr
 ### June 18, 2018 - Hacker Dojo  
 https://openreview.net/pdf?id=BkisuzWRW - Zero Shot Visual Imitation - Reinforcement Learning  
 
-
 ### June 11, 2018 - Hacker Dojo
 https://openreview.net/forum?id=HkL7n1-0b - Wasserstein Auto Encoders - one of ICLR top papers.  
 
@@ -2061,7 +2057,6 @@ https://arxiv.org/pdf/1801.10130.pdf - spherical CNN
 https://arxiv.org/pdf/1710.07313.pdf - Using machine learning to replicate chaotic attractors  
 http://www.bmp.ds.mpg.de/tl_files/bmp/preprints/Zimmermann_Parlitz_preprint.pdf - paper to be published in "chaos"  
 https://www.quantamagazine.org/machine-learnings-amazing-ability-to-predict-chaos-20180418/ - blog post  
-
 
 ### Apr 23, 2018 - Hacker Dojo  
 https://arxiv.org/pdf/1711.10925.pdf - Deep Image Prior  
@@ -2143,7 +2138,7 @@ https://github.com/naturomics/CapsNet-Tensorflow
 https://medium.com/ai%C2%B3-theory-practice-business/understanding-hintons-capsule-networks-part-ii-how-capsules-work-153b6ade9f66  
 
 ___________________________________________________________________________________________________________
-# ======== 2017 ========
+## ======== 2017 ========
 
 ### Dec 11, 2017 - Hacker Dojo  
 https://arxiv.org/pdf/1710.09829.pdf - Dynamic routing between capsules - Hinton  
@@ -2383,7 +2378,7 @@ https://arxiv.org/pdf/1602.02218v2.pdf - using typing to improve RNN behavior
 http://jmlr.org/proceedings/papers/v37/jozefowicz15.pdf - exploration of alternative LSTM architectures  
 
 ___________________________________________________________________________________________________________
-# ======== 2016 ========
+## ======== 2016 ========
 
 ### December 19, 2016 - Hacker Dojo 
 https://arxiv.org/pdf/1611.01576.pdf - Socher qRnn paper
