@@ -1,6 +1,6 @@
 # Deep Learning Study Group  
 Official github of papers, code, etc. for our Deep Learning Study Group.   
-   
+    
 Every week we do a 2 hour deep dive into a recent deep learning paper.  
 We have been meeting weekly for over 10 years and done over 500 papers (listed below).  
 The primary goal is to facilitate technical and mathematical discussion   
