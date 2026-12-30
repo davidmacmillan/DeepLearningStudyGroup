@@ -14,6 +14,12 @@ Meeting time - Tuesdays, 6:30 pm California time on Zoom.
 Zoom and Discord links are on the meetup page:      
 https://www.meetup.com/handsonprogrammingevents/          
 ___________________________________________________________________________________________________________
+### ======== 2027 ========   
+
+### Paper for January 5, 2027:    
+Fast Weight Attention       
+https://arxiv.org/pdf/2608.27763    
+
 ### ======== 2026 ========   
     
 ### Paper for December 29, 2026:    
